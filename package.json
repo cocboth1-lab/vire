@@ -1,0 +1,24 @@
+{
+  "name": "vire",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Vire — Remove Gemini watermarks instantly. Local, secure, private.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:css": "tailwindcss -i ./src/style.css -o ./public/css/output.css --minify",
+    "watch:css": "tailwindcss -i ./src/style.css -o ./public/css/output.css --watch",
+    "build": "npm run build:css && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "gemini",
+    "watermark",
+    "remover",
+    "vue",
+    "vite",
+    "tailwind",
+    "reverse-alpha-blending"
+  ],
+  "license": "MIT"
+}
